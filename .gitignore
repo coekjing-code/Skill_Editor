@@ -1,0 +1,25 @@
+# Unity 忽略规则
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+Logs/
+UserSettings/
+
+Assets/AssetStoreTools*
+Assets/*.meta~
+Packages/.gitignore
+
+# IDE 缓存
+.vs/
+.vscode/
+*.suo
+*.user
+*.csproj
+*.sln
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
+*.log

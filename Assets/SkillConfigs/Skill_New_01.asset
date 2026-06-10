@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd0185b7e407fa4489413b068bca2eac, type: 3}
+  m_Name: Skill_New_01
+  m_EditorClassIdentifier: 
+  skillTotalTime: 2
+  allEvents:
+  - trackType: 0
+    triggerTime: 0
+    duration: 1.823077
+    animClip: {fileID: 7400000, guid: bad8d5ba68a074746a5a835b42573d52, type: 2}
+    animSpeed: 1
+    fadeIn: 0.1
+    fadeOut: 0.1
+    audioClip: {fileID: 0}
+    audioVolume: 0
+    effectPrefab: {fileID: 0}
+    effectOffset: {x: 0, y: 0, z: 0}
+    effectRotation: {x: 0, y: 0, z: 0}
+    followTarget: {fileID: 0}
+    followPath: 
+    hitBoxOwner: {fileID: 0}
+    colliderIndex: 0
+    isHurt: 0
+    attackEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - trackType: 2
+    triggerTime: 0.36923078
+    duration: 0
+    animClip: {fileID: 7400000, guid: bad8d5ba68a074746a5a835b42573d52, type: 2}
+    animSpeed: 1
+    fadeIn: 0.15
+    fadeOut: 0.15
+    audioClip: {fileID: 0}
+    audioVolume: 0
+    effectPrefab: {fileID: 5453936932380680937, guid: f2f5df587dd66c3419b06000eec4690f, type: 3}
+    effectOffset: {x: 1.24, y: 10.92, z: 7.12}
+    effectRotation: {x: 67.54999, y: 2.490002, z: 0}
+    followTarget: {fileID: 0}
+    followPath: 
+    hitBoxOwner: {fileID: 0}
+    colliderIndex: 0
+    isHurt: 0
+    attackEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - trackType: 1
+    triggerTime: 0
+    duration: 0
+    animClip: {fileID: 7400000, guid: bad8d5ba68a074746a5a835b42573d52, type: 2}
+    animSpeed: 1
+    fadeIn: 0.15
+    fadeOut: 0.15
+    audioClip: {fileID: 8300000, guid: aa2119443897c7f4eb30a57d527ed320, type: 3}
+    audioVolume: 1
+    effectPrefab: {fileID: 5453936932380680937, guid: f2f5df587dd66c3419b06000eec4690f, type: 3}
+    effectOffset: {x: 1.24, y: 10.92, z: 7.12}
+    effectRotation: {x: 67.54999, y: 2.490002, z: 0}
+    followTarget: {fileID: 0}
+    followPath: 
+    hitBoxOwner: {fileID: 0}
+    colliderIndex: 0
+    isHurt: 0
+    attackEvent:
+      m_PersistentCalls:
+        m_Calls: []
